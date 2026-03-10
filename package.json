@@ -1,0 +1,29 @@
+{
+  "name": "git-file-history-viewer",
+  "version": "1.0.0",
+  "description": "CLI tool that reads a file's git history and narrates how it evolved over time",
+  "type": "module",
+  "bin": {
+    "git-file-history-viewer": "src/index.ts"
+  },
+  "scripts": {
+    "start": "node --import tsx/esm src/index.ts",
+    "test": "node --import tsx/esm --test tests/**/*.test.ts",
+    "lint": "biome lint src tests",
+    "format": "biome format --write src tests"
+  },
+  "keywords": ["git", "history", "cli", "typescript"],
+  "author": "Rohit Khadatkar",
+  "license": "MIT",
+  "dependencies": {
+    "commander": "^14.0.3",
+    "picocolors": "^1.1.1",
+    "simple-git": "^3.33.0"
+  },
+  "devDependencies": {
+    "@biomejs/biome": "^2.4.6",
+    "@types/node": "^25.4.0",
+    "tsx": "^4.21.0",
+    "typescript": "^5.9.3"
+  }
+}
